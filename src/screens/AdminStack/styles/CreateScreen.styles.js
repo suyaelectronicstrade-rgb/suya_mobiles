@@ -1,0 +1,140 @@
+import { StyleSheet } from 'react-native';
+import { responsiveWidth, responsiveHeight, responsivePadding, responsiveMargin, responsiveRadius } from '../../../helpers/responsiveStyles';
+import theme from '../../../helpers/theme';
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: theme.colors.background,
+  },
+  header: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    padding: responsivePadding(theme.spacing.md),
+    borderBottomWidth: 1,
+    borderBottomColor: theme.colors.textSecondary + '20',
+  },
+  headerTitle: {
+    fontSize: responsiveWidth(18),
+    fontWeight: 'bold',
+    color: theme.colors.text,
+  },
+  imageSection: {
+    padding: responsivePadding(theme.spacing.md),
+  },
+  imageContainer: {
+    marginRight: responsiveMargin(theme.spacing.sm),
+    position: 'relative',
+    borderWidth: 1,
+    borderColor: theme.colors.textSecondary + '20',
+    backgroundColor: theme.colors.surface,
+  },
+  image: {
+    width: responsiveWidth(100),
+    height: responsiveWidth(100),
+    borderRadius: responsiveRadius(8),
+  },
+  removeImage: {
+    position: 'absolute',
+    right: -8,
+    top: -8,
+    backgroundColor: theme.colors.background + '90',
+    borderRadius: 12,
+    padding: 4,
+    borderWidth: 1,
+    borderColor: theme.colors.error + '60',
+  },
+  addImageBtn: {
+    width: responsiveWidth(100),
+    height: responsiveWidth(100),
+    borderRadius: responsiveRadius(8),
+    borderWidth: 1,
+    borderColor: theme.colors.textSecondary + '40',
+    borderStyle: 'dashed',
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: theme.colors.surface + '80',
+  },
+  form: {
+    padding: responsivePadding(theme.spacing.md),
+  },
+  inputGroup: {
+    marginBottom: responsiveMargin(theme.spacing.md),
+  },
+  row: {
+    flexDirection: 'row',
+    marginBottom: responsiveMargin(theme.spacing.md),
+  },
+  label: {
+    fontSize: responsiveWidth(14),
+    color: theme.colors.text + 'E6',
+    marginBottom: responsiveMargin(theme.spacing.xs),
+  },
+  input: {
+    borderWidth: 1,
+    borderColor: theme.colors.textSecondary + '40',
+    backgroundColor: theme.colors.surface,
+    borderRadius: responsiveRadius(8),
+    padding: responsivePadding(theme.spacing.sm),
+    fontSize: responsiveWidth(16),
+    color: theme.colors.text,
+    shadowColor: theme.colors.text,
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.05,
+    shadowRadius: 2,
+    elevation: 2,
+  },
+  pickerContainer: {
+    borderWidth: 1,
+    borderColor: theme.colors.textSecondary + '40',
+    backgroundColor: theme.colors.surface,
+    borderRadius: responsiveRadius(8),
+    overflow: 'hidden',
+    shadowColor: theme.colors.text,
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.05,
+    shadowRadius: 2,
+    elevation: 2,
+  },
+  picker: {
+    height: responsiveHeight(50),
+    width: '100%',
+    color: theme.colors.text,
+    backgroundColor: theme.colors.surface,
+  },
+  errorText: {
+    color: theme.colors.error,
+    fontSize: responsiveWidth(12),
+    marginTop: responsiveMargin(theme.spacing.xs),
+  },
+  section: {
+    backgroundColor: theme.colors.surface + '90',
+    borderRadius: responsiveRadius(12),
+    padding: responsivePadding(theme.spacing.md),
+    marginBottom: responsiveMargin(theme.spacing.md),
+    borderWidth: 1,
+    borderColor: theme.colors.textSecondary + '20',
+  },
+  sectionTitle: {
+    fontSize: responsiveWidth(16),
+    fontWeight: 'bold',
+    color: theme.colors.text,
+    marginBottom: responsiveMargin(theme.spacing.md),
+    borderBottomWidth: 1,
+    borderBottomColor: theme.colors.textSecondary + '20',
+    paddingBottom: responsivePadding(theme.spacing.xs),
+  },
+  submitButton: {
+    backgroundColor: theme.colors.primary,
+    padding: responsivePadding(theme.spacing.md),
+    borderRadius: responsiveRadius(8),
+    alignItems: 'center',
+    marginTop: responsiveMargin(theme.spacing.md),
+  },
+  submitButtonText: {
+    color: theme.colors.background,
+    fontSize: responsiveWidth(16),
+    fontWeight: 'bold',
+  }
+});

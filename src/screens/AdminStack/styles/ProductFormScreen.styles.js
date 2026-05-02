@@ -1,0 +1,191 @@
+import { StyleSheet } from 'react-native';
+import { responsiveWidth, responsivePadding, responsiveMargin, responsiveRadius } from '../../../helpers/responsiveStyles';
+import theme from '../../../helpers/theme';
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    padding: responsivePadding(16),
+  },
+  heading: {
+    marginBottom: responsiveMargin(20),
+    fontSize: responsiveWidth(24),
+    fontWeight: 'bold',
+  },
+  groupHeading: {
+    fontSize: responsiveWidth(18),
+    fontWeight: '600',
+    marginTop: responsiveMargin(16),
+    marginBottom: responsiveMargin(8),
+  },
+  label: {
+    fontSize: responsiveWidth(14),
+    marginVertical: responsiveMargin(8),
+  },
+  input: {
+    marginBottom: responsiveMargin(12),
+    backgroundColor: 'transparent',
+  },
+  chipsContainer: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    marginBottom: responsiveMargin(12),
+  },
+  chip: {
+    margin: responsiveMargin(4),
+  },
+  selectedChip: {
+    backgroundColor: '#198c1b20',
+  },
+  mainImage: {
+    width: responsiveWidth(200),
+    height: responsiveWidth(200),
+    borderRadius: responsiveWidth(8),
+    marginBottom: responsiveMargin(16),
+  },
+  mainImageContainer: {
+    width: responsiveWidth(200),
+    height: responsiveWidth(200),
+    borderRadius: responsiveRadius(8),
+    marginBottom: responsiveMargin(16),
+    position: 'relative',
+    backgroundColor: '#f5f5f5',
+    overflow: 'hidden',
+  },
+  uploadingContainer: {
+    width: responsiveWidth(200),
+    height: responsiveWidth(200),
+    borderRadius: responsiveRadius(8),
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: '#f5f5f5',
+  },
+  uploadingText: {
+    marginTop: responsiveMargin(12),
+    color: theme.colors.primary,
+    fontSize: responsiveWidth(14),
+  },
+  removeImageButton: {
+    position: 'absolute',
+    top: responsivePadding(8),
+    right: responsivePadding(8),
+    backgroundColor: 'rgba(255, 255, 255, 0.9)',
+    borderRadius: responsiveRadius(20),
+    padding: responsivePadding(4),
+    elevation: 2,
+  },
+  changeImageButton: {
+    position: 'absolute',
+    bottom: responsivePadding(8),
+    right: responsivePadding(8),
+    backgroundColor: 'rgba(255, 255, 255, 0.9)',
+    borderRadius: responsiveRadius(20),
+    padding: responsivePadding(4),
+    elevation: 2,
+  },
+  galleryContainer: {
+    marginTop: responsiveMargin(16),
+  },
+  galleryImageContainer: {
+    width: responsiveWidth(100),
+    height: responsiveWidth(100),
+    marginHorizontal: responsiveMargin(4),
+    borderRadius: responsiveRadius(8),
+    overflow: 'hidden',
+    position: 'relative',
+  },
+  galleryUploadingContainer: {
+    width: responsiveWidth(100),
+    height: responsiveWidth(100),
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: '#f5f5f5',
+    borderRadius: responsiveRadius(8),
+  },
+  addGalleryImageButton: {
+    width: responsiveWidth(100),
+    height: responsiveWidth(100),
+    borderRadius: responsiveRadius(8),
+    borderWidth: 1,
+    borderStyle: 'dashed',
+    borderColor: theme.colors.primary,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginHorizontal: responsiveMargin(4),
+  },
+  imagePlaceholder: {
+    width: responsiveWidth(200),
+    height: responsiveWidth(200),
+    borderRadius: responsiveWidth(8),
+    borderWidth: 1,
+    borderStyle: 'dashed',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: responsiveMargin(16),
+  },
+  galleryImage: {
+    width: responsiveWidth(100),
+    height: responsiveWidth(100),
+    borderRadius: responsiveWidth(8),
+  },
+  imageContainer: {
+    margin: responsiveMargin(4),
+  },
+  removeBtn: {
+    position: 'absolute',
+    right: responsiveWidth(4),
+    top: responsiveWidth(4),
+  },
+  addImageBox: {
+    width: responsiveWidth(100),
+    height: responsiveWidth(100),
+    borderRadius: responsiveWidth(8),
+    borderWidth: 1,
+    borderStyle: 'dashed',
+    justifyContent: 'center',
+    alignItems: 'center',
+    margin: responsiveMargin(4),
+  },
+  submitBtn: {
+    marginVertical: responsiveMargin(20),
+  },
+  discountBadge: {
+    position: 'absolute',
+    right: responsiveWidth(8),
+    backgroundColor: '#198c1b',
+    paddingHorizontal: responsivePadding(8),
+    paddingVertical: responsivePadding(4),
+    borderRadius: responsiveWidth(4),
+  },
+  discountText: {
+    color: 'white',
+    fontSize: responsiveWidth(12),
+  },
+  conditionPricingContainer: {
+    marginVertical: responsiveMargin(16),
+    borderWidth: 1,
+    borderColor: '#e0e0e0',
+    borderRadius: responsiveRadius(8),
+    padding: responsivePadding(16),
+  },
+  conditionSection: {
+    marginBottom: responsiveMargin(16),
+    padding: responsivePadding(12),
+    backgroundColor: '#f5f5f5',
+    borderRadius: responsiveRadius(8),
+    position: 'relative',
+  },
+  conditionTitle: {
+    fontSize: responsiveWidth(16),
+    fontWeight: 'bold',
+    marginBottom: responsiveMargin(8),
+    color: '#198c1b',
+  },
+  specInfo: {
+    fontSize: responsiveWidth(14),
+    color: '#198c1b',
+    fontWeight: '500',
+    marginBottom: responsiveMargin(8),
+    textAlign: 'center',
+  }
+});
